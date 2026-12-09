@@ -1,0 +1,19 @@
+{
+  "n_tables": 480,
+  "conditions": [
+    "clean",
+    "dense",
+    "merged",
+    "multiheader",
+    "rotated",
+    "noisy",
+    "blurry",
+    "jpeg"
+  ],
+  "baseline_teds": 1.0,
+  "mean_cells": 40.6125,
+  "mean_spans": 0.5,
+  "teds_empty_mean": 0.027589784897955105,
+  "teds_empty_min": 0.0060240963855421326,
+  "teds_empty_max": 0.04761904761904767
+}

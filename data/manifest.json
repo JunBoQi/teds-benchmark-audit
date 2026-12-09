@@ -1,0 +1,231 @@
+{
+ "n": 24,
+ "conditions": [
+  "clean",
+  "dense",
+  "merged",
+  "multiheader",
+  "rotated",
+  "noisy",
+  "blurry",
+  "jpeg"
+ ],
+ "items": [
+  {
+   "id": "clean_000",
+   "condition": "clean",
+   "n_rows": 4,
+   "n_cols": 4,
+   "n_cells": 16,
+   "image": "images/clean_000.png",
+   "gt": "gt/clean_000.html"
+  },
+  {
+   "id": "clean_001",
+   "condition": "clean",
+   "n_rows": 5,
+   "n_cols": 3,
+   "n_cells": 15,
+   "image": "images/clean_001.png",
+   "gt": "gt/clean_001.html"
+  },
+  {
+   "id": "clean_002",
+   "condition": "clean",
+   "n_rows": 6,
+   "n_cols": 6,
+   "n_cells": 36,
+   "image": "images/clean_002.png",
+   "gt": "gt/clean_002.html"
+  },
+  {
+   "id": "dense_000",
+   "condition": "dense",
+   "n_rows": 10,
+   "n_cols": 13,
+   "n_cells": 130,
+   "image": "images/dense_000.png",
+   "gt": "gt/dense_000.html"
+  },
+  {
+   "id": "dense_001",
+   "condition": "dense",
+   "n_rows": 9,
+   "n_cols": 12,
+   "n_cells": 108,
+   "image": "images/dense_001.png",
+   "gt": "gt/dense_001.html"
+  },
+  {
+   "id": "dense_002",
+   "condition": "dense",
+   "n_rows": 11,
+   "n_cols": 14,
+   "n_cells": 154,
+   "image": "images/dense_002.png",
+   "gt": "gt/dense_002.html"
+  },
+  {
+   "id": "merged_000",
+   "condition": "merged",
+   "n_rows": 8,
+   "n_cols": 6,
+   "n_cells": 44,
+   "image": "images/merged_000.png",
+   "gt": "gt/merged_000.html"
+  },
+  {
+   "id": "merged_001",
+   "condition": "merged",
+   "n_rows": 7,
+   "n_cols": 4,
+   "n_cells": 26,
+   "image": "images/merged_001.png",
+   "gt": "gt/merged_001.html"
+  },
+  {
+   "id": "merged_002",
+   "condition": "merged",
+   "n_rows": 6,
+   "n_cols": 3,
+   "n_cells": 15,
+   "image": "images/merged_002.png",
+   "gt": "gt/merged_002.html"
+  },
+  {
+   "id": "multiheader_000",
+   "condition": "multiheader",
+   "n_rows": 6,
+   "n_cols": 6,
+   "n_cells": 32,
+   "image": "images/multiheader_000.png",
+   "gt": "gt/multiheader_000.html"
+  },
+  {
+   "id": "multiheader_001",
+   "condition": "multiheader",
+   "n_rows": 5,
+   "n_cols": 4,
+   "n_cells": 18,
+   "image": "images/multiheader_001.png",
+   "gt": "gt/multiheader_001.html"
+  },
+  {
+   "id": "multiheader_002",
+   "condition": "multiheader",
+   "n_rows": 8,
+   "n_cols": 5,
+   "n_cells": 37,
+   "image": "images/multiheader_002.png",
+   "gt": "gt/multiheader_002.html"
+  },
+  {
+   "id": "rotated_000",
+   "condition": "rotated",
+   "n_rows": 6,
+   "n_cols": 3,
+   "n_cells": 18,
+   "image": "images/rotated_000.png",
+   "gt": "gt/rotated_000.html"
+  },
+  {
+   "id": "rotated_001",
+   "condition": "rotated",
+   "n_rows": 4,
+   "n_cols": 4,
+   "n_cells": 16,
+   "image": "images/rotated_001.png",
+   "gt": "gt/rotated_001.html"
+  },
+  {
+   "id": "rotated_002",
+   "condition": "rotated",
+   "n_rows": 7,
+   "n_cols": 4,
+   "n_cells": 28,
+   "image": "images/rotated_002.png",
+   "gt": "gt/rotated_002.html"
+  },
+  {
+   "id": "noisy_000",
+   "condition": "noisy",
+   "n_rows": 9,
+   "n_cols": 3,
+   "n_cells": 27,
+   "image": "images/noisy_000.png",
+   "gt": "gt/noisy_000.html"
+  },
+  {
+   "id": "noisy_001",
+   "condition": "noisy",
+   "n_rows": 5,
+   "n_cols": 4,
+   "n_cells": 20,
+   "image": "images/noisy_001.png",
+   "gt": "gt/noisy_001.html"
+  },
+  {
+   "id": "noisy_002",
+   "condition": "noisy",
+   "n_rows": 9,
+   "n_cols": 5,
+   "n_cells": 45,
+   "image": "images/noisy_002.png",
+   "gt": "gt/noisy_002.html"
+  },
+  {
+   "id": "blurry_000",
+   "condition": "blurry",
+   "n_rows": 5,
+   "n_cols": 3,
+   "n_cells": 15,
+   "image": "images/blurry_000.png",
+   "gt": "gt/blurry_000.html"
+  },
+  {
+   "id": "blurry_001",
+   "condition": "blurry",
+   "n_rows": 8,
+   "n_cols": 5,
+   "n_cells": 40,
+   "image": "images/blurry_001.png",
+   "gt": "gt/blurry_001.html"
+  },
+  {
+   "id": "blurry_002",
+   "condition": "blurry",
+   "n_rows": 7,
+   "n_cols": 4,
+   "n_cells": 28,
+   "image": "images/blurry_002.png",
+   "gt": "gt/blurry_002.html"
+  },
+  {
+   "id": "jpeg_000",
+   "condition": "jpeg",
+   "n_rows": 5,
+   "n_cols": 5,
+   "n_cells": 25,
+   "image": "images/jpeg_000.png",
+   "gt": "gt/jpeg_000.html"
+  },
+  {
+   "id": "jpeg_001",
+   "condition": "jpeg",
+   "n_rows": 8,
+   "n_cols": 6,
+   "n_cells": 48,
+   "image": "images/jpeg_001.png",
+   "gt": "gt/jpeg_001.html"
+  },
+  {
+   "id": "jpeg_002",
+   "condition": "jpeg",
+   "n_rows": 8,
+   "n_cols": 6,
+   "n_cells": 48,
+   "image": "images/jpeg_002.png",
+   "gt": "gt/jpeg_002.html"
+  }
+ ]
+}

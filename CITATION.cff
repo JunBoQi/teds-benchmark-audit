@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the manuscript listed below."
+authors:
+  - family-names: Qi
+    given-names: Junbo
+    orcid: "https://orcid.org/0009-0007-0428-5954"
+    affiliation: "College of Art and Information Engineering, Dalian Polytechnic University"
+title: "How Much Structure Does a TEDS Score Hide?"
+abstract: "A 480-image controlled Chinese table benchmark and a corruption study of the TEDS metric."
+version: 0.1.0
+date-released: 2026-12-09
+license: MIT
+repository-code: "https://github.com/JunBoQi/teds-benchmark-audit"
+type: software
